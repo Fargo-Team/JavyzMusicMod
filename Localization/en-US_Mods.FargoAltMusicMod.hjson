@@ -267,8 +267,20 @@ Configs: {
 
 	NowPlayingID: {
 		Tooltip: ""
-		None.Label: None
-		Chat.Label: Chat
-		Notification.Label: Notification
+
+		None: {
+			Label: None
+			Tooltip: ""
+		}
+
+		Chat: {
+			Label: Chat
+			Tooltip: ""
+		}
+
+		Notification: {
+			Label: Notification
+			Tooltip: ""
+		}
 	}
 }
